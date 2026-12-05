@@ -25,6 +25,21 @@ jobs:
             dist/snake.svg?color_snake=#FF4C00&color_dots=#ebedf0,#ffd2bf,#ffa580,#ff7840,#c23a00
             dist/snake-dark.svg?color_snake=#FF4C00&color_dots=#161b22,#4a1600,#8a2900,#c23a00,#ff7840
 
+      - name: Generate blue heat snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/blue-heat-base.svg
+
+      - name: Convert blue heat colors
+        run: |
+          sed 's/#39d353/#00e5ff/g' dist/blue-heat-base.svg \
+          | sed 's/#26a641/#0099cc/g' \
+          | sed 's/#006d32/#0066ff/g' \
+          | sed 's/#0e4429/#001a33/g' \
+          > dist/blue-heat.svg
+          rm dist/blue-heat-base.svg
+
       - name: Generate stats card
         run: python3 scripts/stats.py
         env:
