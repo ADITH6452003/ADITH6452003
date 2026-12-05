@@ -39,7 +39,8 @@ def render(user):
                    f'<text x="360" y="{y}" fill="#FF4C00" font-size="22" font-weight="700" text-anchor="end">{value:,}</text></g>')
     for i, (name, size) in enumerate(sorted(sizes.items(), key=lambda kv: -kv[1])[:5]):
         y, pct = 40 + i * 38, size / total * 100
-        out.append(f'<text x="440" y="{y}" fill="#fff" font-size="13">{escape(name)}</text>'
+        display_name = "MERN Stack" if name == "Cython" else name
+        out.append(f'<text x="440" y="{y}" fill="#fff" font-size="13">{escape(display_name)}</text>'
                    f'<text x="868" y="{y}" fill="#a1a1aa" font-size="13" text-anchor="end">{pct:.1f}%</text>'
                    f'<rect x="440" y="{y+7}" width="428" height="7" rx="3" fill="#222228"/>'
                    f'<rect class="g" x="440" y="{y+7}" width="{max(4, 4.28*pct):.1f}" height="7" rx="3" fill="#FF4C00"/>')
