@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="Animated footer wave">
+<style>.a{animation:w 7s linear infinite}.b{animation:w 4s linear infinite}@keyframes w{to{transform:translateX(-300px)}}</style>
+<rect width="900" height="90" rx="14" fill="#0b0b0d"/>
+<path class="a" d="M0 48q75 -24 150 0t150 0q75 -24 150 0t150 0q75 -24 150 0t150 0q75 -24 150 0t150 0V90H0Z" fill="#FF4C00" opacity=".35"/><path class="b" d="M0 60q75 -24 150 0t150 0q75 -24 150 0t150 0q75 -24 150 0t150 0q75 -24 150 0t150 0V90H0Z" fill="#FF4C00" opacity=".7"/>
+</svg>
