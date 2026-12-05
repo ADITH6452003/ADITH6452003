@@ -1,139 +1,43 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a0a00,100:FF4C00&height=220&section=header&text=ADITH%20•%20SYSTEMS%20ENGINEER&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Build.%20Deploy.%20Scale.%20Repeat.&descAlignY=58&descSize=16&descColor=FF4C00"/>
+  <img src="./assets/header.svg" width="100%" alt="Adith, Systems Engineer"/>
 </p>
+
+I build backend systems and the infrastructure that runs them, with a focus on APIs, AWS, CI/CD and container orchestration.
 
 <p align="center">
-  <a href="https://github.com/ADITH6452003">
-    <img src="https://komarev.com/ghpvc/?username=ADITH6452003&style=for-the-badge&color=FF4C00&label=PROFILE+VIEWS&labelColor=000000"/>
-  </a>
-  <img src="https://img.shields.io/github/followers/ADITH6452003?style=for-the-badge&color=FF4C00&labelColor=000000&label=FOLLOWERS"/>
-  <img src="https://img.shields.io/github/stars/ADITH6452003?style=for-the-badge&color=FF4C00&labelColor=000000&label=STARS"/>
+  <img src="./assets/terminal.svg" width="100%" alt="About Adith: backend systems and APIs, AWS, CI/CD, DevOps. If it can be automated, it should be."/>
 </p>
 
+## Tech Stack
 
-## ░▒▓ WHO AM I ▓▒░
+<img src="./assets/stack.svg" width="100%" alt="Python, Go, Bash, JavaScript, TypeScript, C++, AWS, Docker, Kubernetes, Terraform, GitHub Actions, Linux, PostgreSQL, Redis, MongoDB, Nginx, Prometheus, Grafana"/>
 
-```yaml
-name:     Adith
-handle:   ADITH6452003
-role:     Systems Engineer
-focus:
-  - Backend Systems & APIs
-  - Cloud Infrastructure (AWS)
-  - CI/CD Pipelines & Automation
-  - DevOps & Container Orchestration
-motto:    "If it can be automated, it should be."
-status:   Always deploying something 🚀
-```
+## How I Ship
 
----
+<img src="./assets/pipeline.svg" width="100%" alt="Code, build, test, deploy, monitor"/>
 
-## ░▒▓ TECH STACK ▓▒░
+## GitHub Activity
 
-**Languages**
+<img src="https://raw.githubusercontent.com/ADITH6452003/ADITH6452003/output/stats.svg" width="100%" alt="GitHub statistics and top languages"/>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=FF4C00"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ADITH6452003/ADITH6452003/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/ADITH6452003/ADITH6452003/output/snake.svg" width="100%" alt="Snake animation over my contribution graph"/>
+</picture>
 
-**Cloud & DevOps**
+<!-- FEATURED PROJECTS: remove these comment markers and fill in real projects.
+## Featured Projects
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FF4C00"/>
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| [name](https://github.com/ADITH6452003/name) | One line on the problem and result | Go, Docker |
+-->
 
-**Databases & Tools**
+## Connect
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Nginx-000000?style=for-the-badge&logo=nginx&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus&logoColor=FF4C00"/>
-  <img src="https://img.shields.io/badge/Grafana-000000?style=for-the-badge&logo=grafana&logoColor=FF4C00"/>
-</p>
+[GitHub](https://github.com/ADITH6452003)
+<!-- Add your real links, then move them above this comment:
+· [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [Email](mailto:YOUR-EMAIL)
+-->
 
----
-
-## ░▒▓ SYSTEM METRICS ▓▒░
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ADITH6452003&show_icons=true&theme=vision-friendly-dark&hide_border=true&bg_color=000000&title_color=FF4C00&icon_color=FF4C00&text_color=ffffff&ring_color=FF4C00"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ADITH6452003&theme=highcontrast&hide_border=true&ring=FF4C00&fire=FF4C00&currStreakLabel=FF4C00&background=000000&sideLabels=ffffff&dates=888888"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADITH6452003&layout=compact&theme=vision-friendly-dark&hide_border=true&bg_color=000000&title_color=FF4C00&text_color=ffffff"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ADITH6452003&theme=github_dark&utcOffset=5.5"/>
-</p>
-
----
-
-## ░▒▓ ACTIVITY GRAPH ▓▒░
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ADITH6452003&theme=react-dark&bg_color=000000&color=FF4C00&line=FF4C00&point=ffffff&area=true&area_color=FF4C00&hide_border=true"/>
-</p>
-
----
-
-## ░▒▓ CONTRIBUTION SNAKE ▓▒░
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ADITH6452003/ADITH6452003/output/blue-heat.svg"/>
-    <img src="https://raw.githubusercontent.com/ADITH6452003/ADITH6452003/output/blue-heat.svg" alt="contribution snake"/>
-  </picture>
-</p>
-
----
-
-## ░▒▓ CURRENT SYSTEM STATUS ▓▒░
-
-```text
-██ UPTIME          ████████████████████  99.9%
-██ COMMITS         ████████████████░░░░  ACTIVE
-██ DEPLOYMENTS     █████████████░░░░░░░  CONTINUOUS
-██ LEARNING        ████████████████████  ALWAYS ON
-██ COFFEE LEVEL    ██████████░░░░░░░░░░  REFILLING...
-```
-
----
-
-## ░▒▓ FEATURED PROJECTS ▓▒░
-
-<p align="center">
-  <a href="https://github.com/ADITH6452003">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ADITH6452003&repo=ADITH6452003&theme=vision-friendly-dark&hide_border=true&bg_color=000000&title_color=FF4C00&icon_color=FF4C00&text_color=ffffff"/>
-  </a>
-</p>
-
----
-
-## ░▒▓ CONNECT ▓▒░
-
-<p align="center">
-  <a href="https://github.com/ADITH6452003">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF4C00"/>
-  </a>
-  <a href="https://linkedin.com/in/adith">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF4C00"/>
-  </a>
-  <a href="mailto:adith@example.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FF4C00"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4C00,50:1a0a00,100:000000&height=120&section=footer"/>
-</p>
+<img src="./assets/footer.svg" width="100%" alt=""/>
