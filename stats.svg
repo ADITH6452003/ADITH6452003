@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>.r{animation:in .8s ease-out both}@keyframes in{from{opacity:0;transform:translateY(10px)}}.g{transform-box:fill-box;transform-origin:left;animation:grow 1.4s ease-out both}@keyframes grow{from{transform:scaleX(0)}}</style>
+<rect width="900" height="230" rx="14" fill="#0b0b0d"/>
+<g class="r" style="animation-delay:0.0s"><text x="32" y="50" fill="#a1a1aa" font-size="15">Contributions (past year)</text><text x="360" y="50" fill="#FF4C00" font-size="22" font-weight="700" text-anchor="end">370</text></g>
+<g class="r" style="animation-delay:0.15s"><text x="32" y="96" fill="#a1a1aa" font-size="15">Public repositories</text><text x="360" y="96" fill="#FF4C00" font-size="22" font-weight="700" text-anchor="end">24</text></g>
+<g class="r" style="animation-delay:0.3s"><text x="32" y="142" fill="#a1a1aa" font-size="15">Stars earned</text><text x="360" y="142" fill="#FF4C00" font-size="22" font-weight="700" text-anchor="end">0</text></g>
+<g class="r" style="animation-delay:0.44999999999999996s"><text x="32" y="188" fill="#a1a1aa" font-size="15">Followers</text><text x="360" y="188" fill="#FF4C00" font-size="22" font-weight="700" text-anchor="end">0</text></g>
+<text x="440" y="40" fill="#fff" font-size="13">Python</text><text x="868" y="40" fill="#a1a1aa" font-size="13" text-anchor="end">95.4%</text><rect x="440" y="47" width="428" height="7" rx="3" fill="#222228"/><rect class="g" x="440" y="47" width="408.4" height="7" rx="3" fill="#FF4C00"/>
+<text x="440" y="78" fill="#fff" font-size="13">MERN Stack</text><text x="868" y="78" fill="#a1a1aa" font-size="13" text-anchor="end">2.6%</text><rect x="440" y="85" width="428" height="7" rx="3" fill="#222228"/><rect class="g" x="440" y="85" width="11.0" height="7" rx="3" fill="#FF4C00"/>
+<text x="440" y="116" fill="#fff" font-size="13">C</text><text x="868" y="116" fill="#a1a1aa" font-size="13" text-anchor="end">0.8%</text><rect x="440" y="123" width="428" height="7" rx="3" fill="#222228"/><rect class="g" x="440" y="123" width="4.0" height="7" rx="3" fill="#FF4C00"/>
+<text x="440" y="154" fill="#fff" font-size="13">JavaScript</text><text x="868" y="154" fill="#a1a1aa" font-size="13" text-anchor="end">0.5%</text><rect x="440" y="161" width="428" height="7" rx="3" fill="#222228"/><rect class="g" x="440" y="161" width="4.0" height="7" rx="3" fill="#FF4C00"/>
+<text x="440" y="192" fill="#fff" font-size="13">C++</text><text x="868" y="192" fill="#a1a1aa" font-size="13" text-anchor="end">0.3%</text><rect x="440" y="199" width="428" height="7" rx="3" fill="#222228"/><rect class="g" x="440" y="199" width="4.0" height="7" rx="3" fill="#FF4C00"/>
+</svg>
